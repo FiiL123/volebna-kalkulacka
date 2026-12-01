@@ -1,6 +1,6 @@
 package election
 
-const PublishMinimum = 5
+const questionResultsMinimum = 5
 
 type ChoiceResult struct {
 	PublicOption
@@ -28,7 +28,7 @@ type Results struct {
 }
 
 func BuildResults(e Election, q Questionnaire, submissions [][]string) (Results, error) {
-	r := Results{Submissions: len(submissions), Minimum: PublishMinimum}
+	r := Results{Submissions: len(submissions), Minimum: questionResultsMinimum}
 	counts := make([]map[string]int, len(q.Questions))
 	for i := range counts {
 		counts[i] = map[string]int{}
@@ -49,7 +49,7 @@ func BuildResults(e Election, q Questionnaire, submissions [][]string) (Results,
 			scores[id] += units
 		}
 	}
-	if r.Submissions >= PublishMinimum {
+	if r.Submissions >= questionResultsMinimum {
 		for i, q := range PublicQuestions(q) {
 			row := QuestionResult{ID: q.ID, Topic: q.Topic, Title: q.Title}
 			for _, o := range q.Options {
@@ -62,7 +62,7 @@ func BuildResults(e Election, q Questionnaire, submissions [][]string) (Results,
 		}
 	}
 	var simulated map[string]int
-	if r.Contributing >= PublishMinimum {
+	if r.Contributing > 0 {
 		simulated = AllocateSeats(e.Lists, scores, false)
 	}
 	for _, list := range e.Lists {

@@ -114,14 +114,14 @@ func TestConsentThresholdsRetryAndWithdrawal(t *testing.T) {
 		}
 		total := 0
 		for _, row := range r.Seats {
-			if (row.Simulated != nil) != (votes >= 5) {
+			if (row.Simulated != nil) != (votes > 0) {
 				t.Fatal("incorrect seat visibility")
 			}
 			if row.Simulated != nil {
 				total += *row.Simulated
 			}
 		}
-		if len(r.Seats) != 25 || (votes >= 5 && total != 150) {
+		if len(r.Seats) != 25 || (votes > 0 && total != 150) {
 			t.Fatal("incomplete seats")
 		}
 		if strings.Contains(response.Body.String(), `"sources"`) || strings.Contains(response.Body.String(), `"excerpt"`) ||
@@ -141,7 +141,9 @@ func TestConsentThresholdsRetryAndWithdrawal(t *testing.T) {
 		submit(submissionRequest{Receipt: receipt(i), Version: q.Version, Answers: none, Consent: true}, 204)
 	}
 	results(5, 0)
-	for i := byte(6); i <= 9; i++ {
+	submit(submissionRequest{Receipt: receipt(6), Version: q.Version, Answers: vote, Consent: true}, 204)
+	results(6, 1)
+	for i := byte(7); i <= 9; i++ {
 		submit(submissionRequest{Receipt: receipt(i), Version: q.Version, Answers: vote, Consent: true}, 204)
 	}
 	results(9, 4)

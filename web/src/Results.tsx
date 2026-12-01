@@ -3,6 +3,7 @@ import { fetchResults } from './api';
 import type { PublicResults, QuestionResult, SeatResult } from './api';
 import { Contribution } from './Contribution';
 import { formatPercent } from './score';
+import { SeatChart } from './SeatChart';
 
 export function Results() {
   const [data, setData] = useState<PublicResults>();
@@ -29,7 +30,7 @@ export function Results() {
         <div><dt>Odoslané dotazníky</dt><dd>{data.results.submissions}</dd></div>
         <div><dt>Hlasy pre simuláciu</dt><dd>{data.results.contributing}</dd></div>
       </dl>
-      <SeatComparison seats={data.results.seats} minimum={data.results.minimum} seatSource={data.seatSource} />
+      <SeatComparison seats={data.results.seats} seatSource={data.seatSource} />
       <QuestionResults questions={data.results.questions} minimum={data.results.minimum} total={data.results.submissions} />
       <Methodology data={data} />
     </>}
@@ -37,7 +38,7 @@ export function Results() {
   </div>;
 }
 
-function SeatComparison({ seats, minimum, seatSource }: { seats: SeatResult[]; minimum: number; seatSource: string }) {
+function SeatComparison({ seats, seatSource }: { seats: SeatResult[]; seatSource: string }) {
   const visible = seats.some(row => row.simulated !== undefined);
   const ranked = [...seats].sort((a, b) => b.official - a.official || (b.simulated ?? 0) - (a.simulated ?? 0));
   const leading = ranked.filter(row => row.official > 0 || (row.simulated ?? 0) > 0);
@@ -58,7 +59,11 @@ function SeatComparison({ seats, minimum, seatSource }: { seats: SeatResult[]; m
   return <section aria-labelledby="seats-title">
     <h2 id="seats-title">Porovnanie mandátov</h2>
     <p>Simulácia vychádza z odpovedí návštevníkov pilotu. Do pilotu sa zapájajú dobrovoľní návštevníci. Výsledok závisí aj od výberu ôsmich tém a ponúknutých návrhov.</p>
-    {!visible && <p role="status" className="notice">Simulácia sa zobrazí po {minimum} hlasoch s aspoň jedným vybraným návrhom.</p>}
+    <div className="seat-charts">
+      <SeatChart title="Voľby 2023" seats={leading} result="official" />
+      {visible && <SeatChart title="Simulácia pilotu" seats={leading} result="simulated" />}
+    </div>
+    {!visible && <p role="status" className="notice">Simulácia sa zobrazí po prvom hlase s aspoň jedným vybraným návrhom.</p>}
     <div className="card table-card">
       <table>
         <thead><tr><th scope="col">Strana alebo koalícia</th><th scope="col">Voľby 2023</th><th scope="col">Simulácia pilotu</th></tr></thead>

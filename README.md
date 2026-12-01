@@ -6,7 +6,7 @@
 
 1. V ôsmich otázkach si vyberiete po jednom návrhu alebo možnosť „Žiadny z návrhov“. Mená autorov sa zobrazia po dokončení.
 2. Váš hlas sa rozdelí rovnomerne medzi vybrané návrhy. Pri spoločnom návrhu sa jeho podiel rozdelí medzi autorov. Prehliadač vypočíta osobný výsledok a zobrazí zdroje ku všetkým možnostiam.
-3. So súhlasom sa odpovede započítajú do verejných súhrnov. Rozdelenie odpovedí sa zobrazí po piatich dotazníkoch. Simulácia 150 mandátov sa zobrazí po piatich hlasoch s aspoň jedným vybraným návrhom.
+3. So súhlasom sa odpovede započítajú do verejných súhrnov. Rozdelenie odpovedí sa zobrazí po piatich dotazníkoch. Simulácia 150 mandátov sa zobrazí po prvom hlase s aspoň jedným vybraným návrhom.
 
 Do pilotu sa zapájajú dobrovoľní návštevníci. Výsledok závisí aj od výberu tém a možností.
 
