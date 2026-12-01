@@ -1,0 +1,11 @@
+services:
+  pilot:
+    image: ghcr.io/fiil123/volebna-kalkulacka:${PILOT_IMAGE_TAG:-latest}
+    restart: unless-stopped
+    ports:
+      - "${PILOT_BIND_ADDRESS:-127.0.0.1}:${PILOT_PORT:-3000}:3000"
+    volumes:
+      - pilot-data:/var/lib/pilot
+
+volumes:
+  pilot-data:

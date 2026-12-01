@@ -38,6 +38,17 @@ go run ./cmd/pilot
 
 [Dotazník](http://127.0.0.1:3000/) a [verejné výsledky](http://127.0.0.1:3000/vysledky) obsluhuje jeden server. Go backend používa Gin a ukladá odoslané odpovede do lokálnej databázy SQLite. Frontend je v Reacte a TypeScripte a zostavuje sa cez Vite.
 
+## Spustenie cez Docker Compose
+
+GitHub Actions po každom pushi do vetvy `main` zverejní obraz `ghcr.io/fiil123/volebna-kalkulacka` pre Linux na AMD64 a ARM64 so značkami `latest` a `sha-<commit>`. Po prvom zverejnení nastavte viditeľnosť balíka na **Public** v nastaveniach GitHub Packages. Potom sa dá stiahnuť bez prihlásenia.
+
+```sh
+docker compose pull
+docker compose up -d
+```
+
+Aplikácia je dostupná na [127.0.0.1:3000](http://127.0.0.1:3000/). V súbore `.env` môžete nastaviť `PILOT_BIND_ADDRESS`, `PILOT_PORT` alebo `PILOT_IMAGE_TAG`. Databáza SQLite sa uchováva vo zväzku `pilot-data` aj po výmene kontajnera. Na aktualizáciu zopakujte oba príkazy.
+
 ## Overenie
 
 ```sh
