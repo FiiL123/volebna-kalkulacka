@@ -25,17 +25,18 @@ func TestQuestionnaire(t *testing.T) {
 	if err := ValidateQuestionnaire(e, q); err != nil {
 		t.Fatal(err)
 	}
-	authors := map[string]bool{}
+	appearances := map[string]int{}
 	for _, question := range q.Questions {
 		for _, option := range question.Options {
 			for _, source := range option.Sources {
-				authors[source.List] = true
+				appearances[source.List]++
 			}
 		}
 	}
 	for _, manifesto := range q.Manifestos {
-		if manifesto.Omission == "" && !authors[manifesto.List] {
-			t.Errorf("no sourced option for %s", manifesto.List)
+		count := appearances[manifesto.List]
+		if manifesto.Omission == "" && (count < 8 || count > 10) {
+			t.Errorf("%s appears in %d questions, want 8 to 10", manifesto.List, count)
 		}
 	}
 	q.Questions[0].Options = q.Questions[0].Options[:2]

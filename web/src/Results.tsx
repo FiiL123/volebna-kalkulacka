@@ -58,7 +58,7 @@ function SeatComparison({ seats, seatSource }: { seats: SeatResult[]; seatSource
 
   return <section aria-labelledby="seats-title">
     <h2 id="seats-title">Porovnanie mandátov</h2>
-    <p>Simulácia vychádza z odpovedí návštevníkov pilotu. Do pilotu sa zapájajú dobrovoľní návštevníci. Výsledok závisí aj od výberu ôsmich tém a ponúknutých návrhov.</p>
+    <p>Simulácia vychádza z odpovedí návštevníkov pilotu. Do pilotu sa zapájajú dobrovoľní návštevníci. Výsledok závisí aj od výberu pätnástich tém a ponúknutých návrhov.</p>
     <div className="seat-charts">
       <SeatChart title="Voľby 2023" seats={leading} result="official" />
       {visible && <SeatChart title="Simulácia pilotu" seats={leading} result="simulated" />}
@@ -111,7 +111,7 @@ function Methodology({ data }: { data: PublicResults }) {
       <details>
         <summary>Výber otázok a volebných programov</summary>
         <div className="details-body">
-          <p>Vychádzali sme z desiatich kandidátok s najväčším počtom hlasov v roku 2023. Do pilotu sme vybrali osem tém s doloženými návrhmi aspoň troch kandidátok a s aspoň tromi odlišnými možnosťami. Takmer zhodné návrhy sme zlúčili. Zoznam nižšie uvádza zdroje v poradí podľa počtu hlasov.</p>
+          <p>Vychádzali sme z desiatich kandidátok s najväčším počtom hlasov v roku 2023. Do pilotu sme vybrali pätnásť tém s doloženými návrhmi aspoň troch kandidátok a s aspoň tromi odlišnými možnosťami. Každá kandidátka je zastúpená v 8 až 10 otázkach. Pri návrhoch uvádzame volebný program alebo iný dobový verejný zdroj. Takmer zhodné návrhy sme zlúčili. Zoznam nižšie uvádza zdroje v poradí podľa počtu hlasov.</p>
           <ol className="manifestos">{data.manifestos.map(manifesto => <li key={manifesto.list}>
             {manifesto.url ? <a href={manifesto.url} target="_blank" rel="noreferrer">{data.names[manifesto.list]}</a> :
               <>{data.names[manifesto.list]} · {manifesto.omission}</>}

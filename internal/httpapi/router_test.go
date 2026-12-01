@@ -132,7 +132,7 @@ func TestConsentThresholdsRetryAndWithdrawal(t *testing.T) {
 	}
 
 	submit(submissionRequest{Receipt: receipt(0), Version: q.Version, Answers: vote}, 400)
-	submit(submissionRequest{Receipt: receipt(0), Version: q.Version, Answers: vote[:7], Consent: true}, 400)
+	submit(submissionRequest{Receipt: receipt(0), Version: q.Version, Answers: vote[:len(vote)-1], Consent: true}, 400)
 	submit(submissionRequest{Receipt: receipt(0), Version: q.Version, Answers: append([]string{"invalid"}, vote[1:]...), Consent: true}, 400)
 	submit(submissionRequest{Receipt: receipt(0), Version: "past", Answers: vote, Consent: true}, 400)
 	results(0, 0)

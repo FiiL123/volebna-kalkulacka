@@ -82,9 +82,9 @@ export function Contribution({ completion, onWithdrawal }: {
     {state === 'loading' && <p role="status">Načítavame stav príspevku…</p>}
     {state === 'unavailable' && <p>Prehliadač neumožňuje uložiť kód potrebný na odoslanie a odvolanie súhlasu.</p>}
     {state === 'withdrawn' && <p role="status">Súhlas bol odvolaný. Vaše odpovede sú odstránené z verejných súhrnov.</p>}
-    {state === 'active' && <p role="status">Odpovede z tohto prehliadača sú započítané.</p>}
+    {state === 'active' && <p role="status">Z tohto prehliadača ste už odoslali odpovede do pilotu.</p>}
     {completion && (state === 'empty' || state === 'pending') && <>
-      <p>Ak sa rozhodnete prispieť, odošlete osem odpovedí, verziu dotazníka a náhodný kód. Odpovede použijeme na výpočet verejných súhrnov a simulácie mandátov.</p>
+      <p>Ak sa rozhodnete prispieť, odošlete {completion.answers.length} odpovedí, verziu dotazníka a náhodný kód. Odpovede použijeme na výpočet verejných súhrnov a simulácie mandátov.</p>
       <p>Súhlas môžete odvolať tu alebo na stránke výsledkov v tom istom profile prehliadača. Po vymazaní údajov webu môžete stratiť prístup ku kódu na odvolanie. Po odvolaní ostane v databáze iba odtlačok kódu, aby sa odpovede nezapočítali znova.</p>
       <label className="consent"><input type="checkbox" checked={consent} onChange={event => setConsent(event.target.checked)} />
         Výslovne súhlasím so spracovaním mojich odpovedí na výpočet verejných výsledkov pilotu.

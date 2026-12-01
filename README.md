@@ -1,10 +1,10 @@
 # Voľba návrhov
 
-Čo by sa zmenilo, keby sme v parlamentných voľbách vyberali konkrétne návrhy? **Voľba návrhov** je pilotná volebná kalkulačka založená na programoch desiatich najúspešnejších kandidátok vo voľbách do NR SR v roku 2023.
+Čo by sa zmenilo, keby sme v parlamentných voľbách vyberali konkrétne návrhy? **Voľba návrhov** je pilotná volebná kalkulačka založená na volebných programoch a ďalších dobových verejných návrhoch desiatich najúspešnejších kandidátok vo voľbách do NR SR v roku 2023.
 
 ## Ako funguje
 
-1. V ôsmich otázkach si vyberiete po jednom návrhu alebo možnosť „Žiadny z návrhov“. Mená autorov sa zobrazia po dokončení.
+1. V pätnástich otázkach si vyberiete po jednom návrhu alebo možnosť „Žiadny z návrhov“. Mená autorov sa zobrazia po dokončení.
 2. Váš hlas sa rozdelí rovnomerne medzi vybrané návrhy. Pri spoločnom návrhu sa jeho podiel rozdelí medzi autorov. Prehliadač vypočíta osobný výsledok a zobrazí zdroje ku všetkým možnostiam.
 3. So súhlasom sa odpovede započítajú do verejných súhrnov. Rozdelenie odpovedí sa zobrazí po piatich dotazníkoch. Simulácia 150 mandátov sa zobrazí po prvom hlase s aspoň jedným vybraným návrhom.
 

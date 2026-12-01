@@ -79,7 +79,7 @@ export function Questionnaire() {
       <div className="hero-copy">
         <p className="eyebrow">Slovensko · Parlamentné voľby 2023</p>
         <h1>Čo ak volíme<br /> <mark>návrhy?</mark></h1>
-        <p>Vyberte si z ôsmich tém volebných programov. Autorov uvidíte až na konci, spolu s tým, ako sa medzi strany rozdelil váš hlas.</p>
+        <p>Vyberte si z návrhov z roku 2023 v pätnástich témach. Autorov uvidíte až na konci, spolu s tým, ako sa medzi strany rozdelil váš hlas.</p>
         <button type="button" className="primary" disabled={!data && !error} onClick={() => data ? setStep(0) : load()}>
           {error ? 'Skúsiť znova' : 'Začať dotazník'}
         </button>

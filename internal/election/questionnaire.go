@@ -8,7 +8,7 @@ import (
 )
 
 const None = "none"
-const QuestionCount = 8
+const QuestionCount = 15
 
 type List struct {
 	ID        string `json:"id"`
@@ -101,7 +101,7 @@ func validURL(value string) bool {
 
 func ValidateQuestionnaire(e Election, q Questionnaire) error {
 	if len(e.Lists) < 10 || len(q.Manifestos) != 10 || len(q.Questions) != QuestionCount || q.Version == "" {
-		return fmt.Errorf("expected ten ranked manifestos, eight questions and a version")
+		return fmt.Errorf("expected ten ranked manifestos, %d questions and a version", QuestionCount)
 	}
 	ranked := slices.Clone(e.Lists)
 	slices.SortFunc(ranked, func(a, b List) int {

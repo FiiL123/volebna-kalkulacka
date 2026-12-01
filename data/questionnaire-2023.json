@@ -1,5 +1,5 @@
 {
-  "version": "nr-sr-2023-v1",
+  "version": "nr-sr-2023-v3",
   "manifestos": [
     {
       "list": "smer",
@@ -50,13 +50,25 @@
       "options": [
         {
           "id": "1",
-          "text": "Posilniť financovanie výstavby nájomných bytov cez samosprávy, družstvá a sociálne podniky bývania. Časť výdavkov pokryť z eurofondov.",
+          "text": "Rozšíriť verejnú podporu výstavby nájomných bytov cez mestá a obce. Medzi navrhované zdroje patria štátne príspevky, zvýhodnené úvery a eurofondy. Jeden z návrhov počíta aj so zapojením družstiev a sociálnych podnikov bývania.",
           "sources": [
             {
               "list": "hlas",
               "url": "https://strana-hlas.sk/wp-content/uploads/2023/09/Rezortny-program-HLAS.pdf#page=6",
               "location": "PDF, strana 6",
               "excerpt": "masívnejšie financovať výstavbu nájomných bytov"
+            },
+            {
+              "list": "smer",
+              "url": "https://www.strana-smer.sk/aktuality/blogy/post/volby-2023",
+              "location": "Návrat dôstojnosti do života ľudí – Ad 3",
+              "excerpt": "Zvýši nenávratný štátny príspevok"
+            },
+            {
+              "list": "republika",
+              "url": "https://www.hnutie-republika.sk/samosprava-a-regionalny-rozvoj/",
+              "location": "Program pre samosprávu a regionálny rozvoj",
+              "excerpt": "výstavbu mestských/obecných bytov najmä pre mladé rodiny"
             }
           ]
         },
@@ -81,6 +93,18 @@
               "url": "https://progresivne.sk/programy/byvanie/#dostupnost-byvania",
               "location": "Dostupnosť bývania",
               "excerpt": "náklady na bývanie, ktoré presiahnu 30 % príjmu domácnosti"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Zaviesť daňový bonus na úroky z hypotéky vo výške 100 € mesačne.",
+          "sources": [
+            {
+              "list": "sns",
+              "url": "https://www.sns.sk/documents/volebny-program-2023.pdf#page=1",
+              "location": "Priorita 1 · PDF, strana 1",
+              "excerpt": "bonus 100,- EUR mesačne na hypotekárne úroky"
             }
           ]
         }
@@ -126,6 +150,24 @@
               "excerpt": "Zadefinujeme verejnú minimálnu sieť ambulancií"
             }
           ]
+        },
+        {
+          "id": "4",
+          "text": "Zaviesť opatrenia, ktoré motivujú slovenských lekárov, sestry a ďalších zdravotníkov pracujúcich v zahraničí, aby sa vrátili pracovať na Slovensko.",
+          "sources": [
+            {
+              "list": "ps",
+              "url": "https://progresivne.sk/program/ambulancie-chrbtica-systemu/",
+              "location": "Ambulancie, chrbtica systému",
+              "excerpt": "krízový program pre návrat slovenských zdravotníkov"
+            },
+            {
+              "list": "smer",
+              "url": "https://www.strana-smer.sk/aktuality/blogy/post/volby-2023",
+              "location": "Návrat dôstojnosti do života ľudí – Ad 4",
+              "excerpt": "motivačné opatrenia na návrat lekárov"
+            }
+          ]
         }
       ]
     },
@@ -149,6 +191,12 @@
               "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
               "location": "Regióny – Infrastruktúra",
               "excerpt": "verejnú súťaž na prevádzkovanie služieb"
+            },
+            {
+              "list": "kdh",
+              "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=104",
+              "location": "Doprava – Sociálno-ekonomický rozmer dopravy · PDF, strana 104",
+              "excerpt": "ďalšiu liberalizáciu autobusovej a železničnej dopravy"
             }
           ]
         },
@@ -209,13 +257,19 @@
         },
         {
           "id": "3",
-          "text": "Pravidelne zvyšovať platy tak, aby ich pomer k platom vysokoškolsky vzdelaných ľudí dosahoval hodnoty bližšie ku krajinám OECD.",
+          "text": "Zvyšovať platy učiteľov tak, aby sa ich pomer k platom iných vysokoškolsky vzdelaných ľudí priblížil pomeru v zahraničí.",
           "sources": [
             {
               "list": "dem",
               "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=39",
               "location": "PDF, strana 39",
               "excerpt": "priblížil pomeru v krajinách OECD"
+            },
+            {
+              "list": "ps",
+              "url": "https://progresivne.sk/programy/vzdelana-buducnost/",
+              "location": "Vzdelaná budúcnosť – Učitelia a učiteľky",
+              "excerpt": "v rovnakom pomere k platom vysokoškolsky vzdelaných ľudí"
             }
           ]
         }
@@ -246,25 +300,49 @@
         },
         {
           "id": "2",
-          "text": "Rozložiť dodatočné dôchodkové dávky do 12 mesačných dôchodkov s ohľadom na verejné financie. Úpravu dôchodkov oprieť o vývoj miezd a inflácie.",
+          "text": "Pri pravidelnom zvyšovaní dôchodkov zohľadňovať rast miezd aj infláciu. Jeden z návrhov by s ohľadom na verejné financie rozložil dodatočné dávky do 12 mesačných dôchodkov.",
           "sources": [
             {
               "list": "kdh",
               "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=97",
               "location": "PDF, strana 97",
               "excerpt": "rozložíme do pravidelných 12 mesačných dôchodkov"
+            },
+            {
+              "list": "olano",
+              "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf#page=53",
+              "location": "Dôchodkový systém, bod 19 · PDF, strana 53",
+              "excerpt": "aj podľa rastu priemernej mzdy"
             }
           ]
         },
         {
           "id": "3",
-          "text": "Zvyšovať dôchodky najmä reformou druhého a tretieho piliera v kombinácii so širšími zmenami v ekonomike.",
+          "text": "Posilniť dôchodkové sporenie. Jeden z návrhov počíta s reformou druhého a tretieho piliera ako súčasťou širších zmien v ekonomike.",
           "sources": [
             {
               "list": "ps",
               "url": "https://progresivne.sk/program/",
               "location": "Dôchodky",
               "excerpt": "najmä vďaka reforme 2. a 3. piliera"
+            },
+            {
+              "list": "republika",
+              "url": "https://www.hnutie-republika.sk/financie-a-rozpocet/",
+              "location": "Zdravé verejné financie, funkčný štát",
+              "excerpt": "posilníme a zabezpečíme sporiaci systém"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Zvýšiť starobné dôchodky ľudí nad 70 rokov aspoň na 600 € mesačne.",
+          "sources": [
+            {
+              "list": "sns",
+              "url": "https://www.sns.sk/documents/volebny-program-2023.pdf#page=1",
+              "location": "Priorita 2 · PDF, strana 1",
+              "excerpt": "600,- EUR mesačne"
             }
           ]
         }
@@ -313,13 +391,25 @@
         },
         {
           "id": "4",
-          "text": "Vybudovať nový jadrový zdroj, ktorý začne fungovať najneskôr pri vyčerpaní životnosti reaktorov V2 v Jaslovských Bohuniciach.",
+          "text": "Podporiť prípravu a výstavbu nového jadrového zdroja. V jednom z návrhov má začať fungovať najneskôr po skončení životnosti reaktorov V2 v Jaslovských Bohuniciach.",
           "sources": [
             {
               "list": "kdh",
               "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=27",
               "location": "PDF, strana 27",
               "excerpt": "najneskôr pri vyčerpaní životnosti reaktorov"
+            },
+            {
+              "list": "sas",
+              "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view#page=35",
+              "location": "Energetika – Nové zdroje elektrickej energie, bod 20 · PDF, strana 35",
+              "excerpt": "prípravu projektu nového jadrového zdroja"
+            },
+            {
+              "list": "aliancia",
+              "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
+              "location": "Krajina – Energetika",
+              "excerpt": "príprava a začatie výstavby novej jadrovej elektrárne"
             }
           ]
         }
@@ -381,13 +471,19 @@
       "options": [
         {
           "id": "1",
-          "text": "Zrušiť právomoc generálneho prokurátora rušiť právoplatné rozhodnutia podľa § 363 a ochranu zákonnosti rozhodnutí presunúť na súdy.",
+          "text": "Presunúť rozhodovanie o zákonnosti v prípravnom konaní podľa § 363 od generálneho prokurátora na súd.",
           "sources": [
             {
               "list": "dem",
               "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=18",
               "location": "PDF, strana 18",
               "excerpt": "zrušením právomoci zrušiť právoplatné rozhodnutia"
+            },
+            {
+              "list": "ps",
+              "url": "https://progresivne.sk/program/boj-proti-kriminalite-a-korupcii/",
+              "location": "Boj proti kriminalite a korupcii",
+              "excerpt": "posledné slovo sudca/sudkyňa pre prípravné konanie"
             }
           ]
         },
@@ -412,6 +508,457 @@
               "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf",
               "location": "Prokuratúra, bod 18 · PDF, strany 21–22",
               "excerpt": "mimoriadny opravný prostriedok zavedený do právneho poriadku"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Podmieniť rušenie rozhodnutí podľa § 363 zapojením kolektívneho orgánu prokurátorskej samosprávy.",
+          "sources": [
+            {
+              "list": "kdh",
+              "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=115",
+              "location": "Fungujúci právny štát – Prokuratúra · PDF, strana 115",
+              "excerpt": "kolektívneho orgánu v rámci prokurátorskej samosprávy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "referendum",
+      "topic": "Referendum",
+      "title": "Ktorú zmenu pravidiel celoštátneho referenda by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Znížiť hranicu účasti pri referendách o dôležitých otázkach verejného záujmu. O predčasných voľbách do parlamentu by sa rozhodovalo v samostatnom ľudovom hlasovaní s hranicou účasti 50 %.",
+          "sources": [
+            {
+              "list": "olano",
+              "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf#page=33",
+              "location": "Referendum a petície, bod 1a · PDF, strana 33",
+              "excerpt": "kvórum pre účasť bude nižšie ako 50%"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Zachovať súčasnú hranicu účasti a podporiť zmeny pravidiel, ktoré posilnia dôveru občanov v referendum.",
+          "sources": [
+            {
+              "list": "dem",
+              "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=36",
+              "location": "Referendum a demokratické občianstvo · PDF, strana 36",
+              "excerpt": "Nebudeme súhlasiť s návrhmi na zníženie kvóra"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Umožniť občanom vyvolať predčasné parlamentné voľby referendom. Jeden z návrhov výslovne umožňuje vopred preveriť súlad otázky s ústavou.",
+          "sources": [
+            {
+              "list": "sns",
+              "url": "https://www.sns.sk/documents/volebny-program-2023.pdf#page=2",
+              "location": "Priorita 10 · PDF, strana 2",
+              "excerpt": "vyvolať predčasné voľby do NR SR"
+            },
+            {
+              "list": "smer",
+              "url": "https://tv.nrsr.sk/archiv/schodza/8/78?DisplayChairman=true&MeetingDate=26012023",
+              "location": "Vystúpenie za poslanecký klub SMER, 26. 1. 2023 o 10:28",
+              "excerpt": "právo priamo v referende rozhodovať"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "road-infrastructure",
+      "topic": "Cesty a diaľnice",
+      "title": "Ktoré opatrenie pri výstavbe a obnove ciest by malo dostať prednosť?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Pri vysporiadaní pozemkov pod dopravnými stavbami využiť cenovú mapu na určenie cien pozemkov a zjednodušenie rokovaní s vlastníkmi.",
+          "sources": [
+            {
+              "list": "kdh",
+              "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=106",
+              "location": "Doprava – Majetkovoprávne vysporiadanie pozemkov pod dopravnou infraštruktúrou · PDF, strana 106",
+              "excerpt": "vypracovanie cenovej mapy"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Pri výstavbe diaľnic presunúť povinnosť doložiť vysporiadanie pozemkov z povoľovania stavby až na kolaudáciu.",
+          "sources": [
+            {
+              "list": "republika",
+              "url": "https://cyklokoalicia.sk/wp-content/uploads/2023/09/Volby2023_Programy.odt_0-1.pdf#page=34",
+              "location": "Diaľnice a cestná sieť, bod 5 · dobový archív · PDF, strana 34",
+              "excerpt": "vysporiadania nehnuteľností"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Viac peňazí z mýtnych poplatkov použiť na cestnú sieť. Jeden z návrhov by na obnovu ciest I. triedy vyčlenil aspoň polovicu mýta vybraného na týchto cestách.",
+          "sources": [
+            {
+              "list": "sns",
+              "url": "https://www.sns.sk/documents/volebny-program-2023.pdf#page=2",
+              "location": "Priorita 6 · PDF, strana 2",
+              "excerpt": "dopravnej siete získaných z mýtnych poplatkov"
+            },
+            {
+              "list": "aliancia",
+              "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
+              "location": "Regióny – Infrastruktúra",
+              "excerpt": "Aspoň polovica mýta"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Spustiť program opráv cestných mostov, aby sa zlepšil ich technický stav.",
+          "sources": [
+            {
+              "list": "hlas",
+              "url": "https://cyklokoalicia.sk/wp-content/uploads/2023/09/Volby2023_Programy.odt_0-1.pdf#page=22",
+              "location": "Doprava – Dôraz na strategickú dopravnú infraštruktúru · dobový archív · PDF, strana 22",
+              "excerpt": "zásadný program opráv mostov po celom Slovensku"
+            },
+            {
+              "list": "olano",
+              "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf#page=108",
+              "location": "Doprava – Dlh v údržbe, bod 22 · PDF, strana 108",
+              "excerpt": "navrhneme komplexný mostný program"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "domestic-food",
+      "topic": "Domáce potraviny",
+      "title": "Ktorý spôsob podpory domácich výrobcov potravín by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Presadiť dodávky čerstvých potravín z najbližšieho okolia do škôl a domovov sociálnych služieb.",
+          "sources": [
+            {
+              "list": "republika",
+              "url": "https://www.hnutie-republika.sk/samosprava-a-regionalny-rozvoj/",
+              "location": "Program pre samosprávu a regionálny rozvoj",
+              "excerpt": "dodávané kvalitné a čerstvé potraviny z najbližšieho okolia"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Zaviesť národný program štátnych stimulov pre slovenské poľnohospodárstvo a potravinárstvo.",
+          "sources": [
+            {
+              "list": "smer",
+              "url": "https://www.strana-smer.sk/aktuality/blogy/post/volby-2023",
+              "location": "Návrat dôstojnosti do života ľudí – Ad 1",
+              "excerpt": "Národný program štátnych stimulov do slovenského poľnohospodárstva a potravinárstva"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Zjednodušiť podmienky, za ktorých môžu farmári predávať svoje výrobky priamo spotrebiteľom.",
+          "sources": [
+            {
+              "list": "aliancia",
+              "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
+              "location": "Regióny – Poľnohospodárstvo, rozvoj vidieka",
+              "excerpt": "zjednodušíme podmienky priameho predaja konečným spotrebiteľom"
+            },
+            {
+              "list": "olano",
+              "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf#page=112",
+              "location": "Pôdohospodárstvo – Predaj z dvora, bod 29 · PDF, strana 112",
+              "excerpt": "Rozšírime predaj z dvora"
+            },
+            {
+              "list": "kdh",
+              "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=12",
+              "location": "Ekonomický rozvoj – Hospodárska politika · PDF, strana 12",
+              "excerpt": "možnosť predaja z dvora"
+            },
+            {
+              "list": "dem",
+              "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=28",
+              "location": "Poľnohospodárstvo a lesy · PDF, strana 28",
+              "excerpt": "Obmedzíme byrokraciu predaja z dvora"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Podporiť slovenských potravinárov a zvyšovať podiel slovenských potravín v ponuke obchodov.",
+          "sources": [
+            {
+              "list": "sns",
+              "url": "https://www.sns.sk/documents/volebny-program-2023.pdf#page=3",
+              "location": "Priorita 12 · PDF, strana 3",
+              "excerpt": "podielu slovenských potravín na pultoch obchodov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-government",
+      "topic": "Samosprávy",
+      "title": "Ktorú zmenu usporiadania samospráv by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Rozdeliť obce a mestá do kategórií podľa rozsahu ich právomocí. Vybrané obce by vykonávali aj prenesené úlohy štátu alebo by hostili centrá zdieľaných služieb.",
+          "sources": [
+            {
+              "list": "hlas",
+              "url": "https://strana-hlas.sk/wp-content/uploads/2023/09/Rezortny-program-HLAS.pdf#page=13",
+              "location": "Program pre samosprávy – Odstupňovanie kompetencií · PDF, strana 13",
+              "excerpt": "obec s rozšírenou pôsobnosťou"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Usporiadať územnú správu podľa prirodzených regiónov a zosúladiť ich financovanie s právomocami.",
+          "sources": [
+            {
+              "list": "aliancia",
+              "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
+              "location": "Regióny – Verejná správa",
+              "excerpt": "založený na princípe prirodzených regiónov"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Znížiť počet samosprávnych krajov na 3 + 1 alebo 4 + 1.",
+          "sources": [
+            {
+              "list": "republika",
+              "url": "https://www.hnutie-republika.sk/samosprava-a-regionalny-rozvoj/",
+              "location": "Program pre samosprávu a regionálny rozvoj",
+              "excerpt": "na 3+1, prípadne 4+1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "car-transition",
+      "topic": "Budúcnosť osobných áut",
+      "title": "Ktoré opatrenie v oblasti pohonu osobných áut by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Podporiť výstavbu siete nabíjacích bodov pre elektromobily. Jeden z návrhov počíta aj so zjednodušením pravidiel a finančnou pomocou pri ich výstavbe.",
+          "sources": [
+            {
+              "list": "ps",
+              "url": "https://progresivne.sk/program/udrzatelna-doprava/",
+              "location": "Udržateľná doprava",
+              "excerpt": "finančnej pomoci pre výstavbu nabíjacích bodov"
+            },
+            {
+              "list": "hlas",
+              "url": "https://strana-hlas.sk/wp-content/uploads/2023/09/Rezortny-program-HLAS.pdf#page=27",
+              "location": "Energetika – Energetická efektívnosť · PDF, strana 27",
+              "excerpt": "výstavbu siete dobíjacích staníc"
+            },
+            {
+              "list": "aliancia",
+              "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
+              "location": "Regióny – Infrastruktúra",
+              "excerpt": "rozvoj infraštruktúry na ich rýchle nabíjanie"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Presadiť, aby sa aj po roku 2035 dali kúpiť autá s tradičným pohonom.",
+          "sources": [
+            {
+              "list": "republika",
+              "url": "https://cyklokoalicia.sk/wp-content/uploads/2023/09/Volby2023_Programy.odt_0-1.pdf#page=34",
+              "location": "Elektromobilita, bod 2 · dobový archív · PDF, strana 34",
+              "excerpt": "aj po roku 2035 zostala zachovaná možnosť kúpy auta"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Finančne podporiť nákup elektromobilov, aby vzrástol ich podiel medzi osobnými autami.",
+          "sources": [
+            {
+              "list": "olano",
+              "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf#page=109",
+              "location": "Doprava – Ekologická doprava, bod 44 · PDF, strana 109",
+              "excerpt": "Vytvoríme finančnú podporu pre nákup elektromobilov"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Dočasne oslobodiť vozidlá bez emisií CO₂ od poplatku za používanie diaľnic, napríklad do roku 2030.",
+          "sources": [
+            {
+              "list": "dem",
+              "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=59",
+              "location": "Cestná doprava a infraštruktúra · PDF, strana 59",
+              "excerpt": "100 % zľavu z poplatku za používanie diaľnic"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "topic": "Voda",
+      "title": "Ktoré opatrenie v oblasti ochrany a využívania vody by malo dostať prednosť?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Obnovovať vetrolamy a podporovať ďalšie opatrenia na poľnohospodárskej pôde, ktoré pomáhajú zadržiavať vodu v krajine. Jeden z návrhov počíta aj so zlepšením riadenia závlah.",
+          "sources": [
+            {
+              "list": "aliancia",
+              "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
+              "location": "Regióny – Poľnohospodárstvo, rozvoj vidieka",
+              "excerpt": "opätovnú výsadbu vetrolamov"
+            },
+            {
+              "list": "dem",
+              "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=27",
+              "location": "Poľnohospodárstvo a lesy – Ekoschémy · PDF, strana 27",
+              "excerpt": "zasakovacie pásy, medze, vetrolamy"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Rozšíriť prístup obcí k verejnej kanalizácii. Niektoré z návrhov počítajú aj s dobudovaním vodovodov alebo s využitím eurofondov.",
+          "sources": [
+            {
+              "list": "olano",
+              "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf#page=61",
+              "location": "Ochrana a racionálne využívanie prírodných zdrojov, bod 30 · PDF, strana 61",
+              "excerpt": "napojenia ľudí a obcí na verejné vodovody a kanalizáciu"
+            },
+            {
+              "list": "hlas",
+              "url": "https://strana-hlas.sk/wp-content/uploads/2023/09/Rezortny-program-HLAS.pdf#page=9",
+              "location": "Regióny – Základná infraštruktúra · PDF, strana 9",
+              "excerpt": "Opätovne zavedieme národný plán budovania"
+            },
+            {
+              "list": "sas",
+              "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view#page=107",
+              "location": "Životné prostredie – Voda · PDF, strana 107",
+              "excerpt": "spoločný projekt na dobudovanie kanalizácie"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "V stavebných predpisoch uprednostniť vsakovanie dažďovej vody alebo jej zachytenie a využitie tam, kde spadla.",
+          "sources": [
+            {
+              "list": "ps",
+              "url": "https://progresivne.sk/program/adaptacia/",
+              "location": "Adaptácia",
+              "excerpt": "povrchovým vsakovaním alebo zachytením"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Pripraviť financovaný národný program ochrany vody a odmietnuť ďalšiu privatizáciu vodných zdrojov.",
+          "sources": [
+            {
+              "list": "smer",
+              "url": "https://www.strana-smer.sk/aktuality/blogy/post/volby-2023",
+              "location": "Návrat dôstojnosti do života ľudí – Ad 1",
+              "excerpt": "Národný program ochrany vody na Slovensku"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "work-income",
+      "topic": "Mzdy, dane a odvody",
+      "title": "Ktorú zmenu v oblasti miezd, daní z príjmu alebo odvodov by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Na jeden rok odpustiť sociálne odvody za ľudí, ktorí nastúpia do prvého zamestnania hneď po skončení školy.",
+          "sources": [
+            {
+              "list": "sns",
+              "url": "https://www.sns.sk/documents/volebny-program-2023.pdf#page=1",
+              "location": "Priorita 4 · PDF, strana 1",
+              "excerpt": "obdobie jedného roka za prvozamestnancov"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Automaticky upravovať minimálnu mzdu a príplatky podľa vývoja ekonomických ukazovateľov.",
+          "sources": [
+            {
+              "list": "smer",
+              "url": "https://www.strana-smer.sk/aktuality/blogy/post/volby-2023",
+              "location": "Návrat dôstojnosti do života ľudí – Ad 1",
+              "excerpt": "automatické naviazanie na reálne makroekonomické ukazovatele"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Zaviesť hranicu príjmu oslobodenú od odvodov podľa vzoru nezdaniteľnej časti základu dane.",
+          "sources": [
+            {
+              "list": "aliancia",
+              "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
+              "location": "Krajina – Financie, hospodárska politika",
+              "excerpt": "podobný ako nezdaniteľný základ dane"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Príplatky za prácu v noci a cez víkend určiť pevnou sumou.",
+          "sources": [
+            {
+              "list": "sas",
+              "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view#page=143",
+              "location": "Práca a zamestnávanie – Zmena príplatkov, bod 16 · PDF, strana 143",
+              "excerpt": "opäť stanovíme pevnou sumou"
+            }
+          ]
+        },
+        {
+          "id": "5",
+          "text": "Znížiť dane z príjmu fyzických osôb a presunúť časť daňového zaťaženia na spotrebu, najmä na luxusný tovar.",
+          "sources": [
+            {
+              "list": "republika",
+              "url": "https://www.hnutie-republika.sk/financie-a-rozpocet/",
+              "location": "Zdravé verejné financie, funkčný štát",
+              "excerpt": "znížime dane z príjmu fyzických osôb"
             }
           ]
         }
