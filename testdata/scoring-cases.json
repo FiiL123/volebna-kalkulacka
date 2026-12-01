@@ -1,0 +1,178 @@
+{
+  "questions": [
+    {
+      "options": [
+        {
+          "id": "shared",
+          "sources": [
+            {
+              "list": "a"
+            },
+            {
+              "list": "b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": [
+        {
+          "id": "single",
+          "sources": [
+            {
+              "list": "a"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": [
+        {
+          "id": "single",
+          "sources": [
+            {
+              "list": "c"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": [
+        {
+          "id": "single",
+          "sources": [
+            {
+              "list": "d"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": [
+        {
+          "id": "single",
+          "sources": [
+            {
+              "list": "e"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": [
+        {
+          "id": "single",
+          "sources": [
+            {
+              "list": "f"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": [
+        {
+          "id": "single",
+          "sources": [
+            {
+              "list": "g"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "options": [
+        {
+          "id": "single",
+          "sources": [
+            {
+              "list": "h"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "name": "four proposals with shared option",
+      "answers": [
+        "shared",
+        "single",
+        "single",
+        "single",
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "want": {
+        "a": 793800,
+        "b": 264600,
+        "c": 529200,
+        "d": 529200
+      }
+    },
+    {
+      "name": "no proposals",
+      "answers": [
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "want": {}
+    },
+    {
+      "name": "one shared proposal",
+      "answers": [
+        "shared",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "want": {
+        "a": 1058400,
+        "b": 1058400
+      }
+    },
+    {
+      "name": "all proposals",
+      "answers": [
+        "shared",
+        "single",
+        "single",
+        "single",
+        "single",
+        "single",
+        "single",
+        "single"
+      ],
+      "want": {
+        "a": 396900,
+        "b": 132300,
+        "c": 264600,
+        "d": 264600,
+        "e": 264600,
+        "f": 264600,
+        "g": 264600,
+        "h": 264600
+      }
+    }
+  ]
+}

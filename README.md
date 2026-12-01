@@ -1,0 +1,51 @@
+# Voľba návrhov
+
+Čo by sa zmenilo, keby sme v parlamentných voľbách vyberali konkrétne návrhy? **Voľba návrhov** je pilotná volebná kalkulačka založená na programoch desiatich najúspešnejších kandidátok vo voľbách do NR SR v roku 2023.
+
+## Ako funguje
+
+1. V ôsmich otázkach si vyberiete po jednom návrhu alebo možnosť „Žiadny z návrhov“. Mená autorov sa zobrazia po dokončení.
+2. Váš hlas sa rozdelí rovnomerne medzi vybrané návrhy. Pri spoločnom návrhu sa jeho podiel rozdelí medzi autorov. Prehliadač vypočíta osobný výsledok a zobrazí zdroje ku všetkým možnostiam.
+3. So súhlasom sa odpovede započítajú do verejných súhrnov. Rozdelenie odpovedí sa zobrazí po piatich dotazníkoch. Simulácia 150 mandátov sa zobrazí po piatich hlasoch s aspoň jedným vybraným návrhom.
+
+Do pilotu sa zapájajú dobrovoľní návštevníci. Výsledok závisí aj od výberu tém a možností.
+
+## Ukážky
+
+**Dotazník**
+
+![Otázka o dostupnosti bývania s anonymnými návrhmi z volebných programov](docs/screenshots/dotaznik.png)
+
+**Osobný výsledok**
+
+![Rozdelenie jedného hlasu medzi kandidátky podľa vybraných návrhov](docs/screenshots/osobny-vysledok.png)
+
+**Porovnanie mandátov**
+
+Simulácia na snímke používa ukážkové odpovede. Stĺpec „Voľby 2023“ uvádza skutočné mandáty.
+
+![Oficiálne mandáty z roku 2023 vedľa simulácie z ukážkových odpovedí](docs/screenshots/porovnanie-mandatov.png)
+
+## Lokálne spustenie
+
+Potrebujete Go 1.26 alebo novší a Node.js 22.12 alebo novší.
+
+```sh
+npm --prefix web ci
+npm --prefix web run build
+go run ./cmd/pilot
+```
+
+[Dotazník](http://127.0.0.1:3000/) a [verejné výsledky](http://127.0.0.1:3000/vysledky) obsluhuje jeden server. Go backend používa Gin a ukladá odoslané odpovede do lokálnej databázy SQLite. Frontend je v Reacte a TypeScripte a zostavuje sa cez Vite.
+
+## Overenie
+
+```sh
+go test -race ./...
+npm --prefix web test
+npm --prefix web run typecheck
+```
+
+Testy Go a TypeScriptu používajú rovnaké príklady na kontrolu bodovania. Samostatný test porovnáva výpočet mandátov s oficiálnym výsledkom volieb 2023.
+
+[Otázky a odkazy na programy](data/questionnaire-2023.json) · [Špecifikácia pilotu](specs/policy-vote-pilot/spec.md) · [Oficiálne mandáty 2023](https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html)

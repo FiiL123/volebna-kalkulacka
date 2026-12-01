@@ -1,0 +1,207 @@
+{
+  "lists": [
+    {
+      "id": "list-1",
+      "name": "Pirátska strana - Slovensko",
+      "ballot": 1,
+      "coalition": 1,
+      "votes": 9358,
+      "seats": 0
+    },
+    {
+      "id": "list-2",
+      "name": "PRINCÍP",
+      "ballot": 2,
+      "coalition": 1,
+      "votes": 1817,
+      "seats": 0
+    },
+    {
+      "id": "ps",
+      "name": "PS",
+      "ballot": 3,
+      "coalition": 1,
+      "votes": 533136,
+      "seats": 32
+    },
+    {
+      "id": "list-4",
+      "name": "SPOLOČNE OBČANIA SLOVENSKA",
+      "ballot": 4,
+      "coalition": 1,
+      "votes": 2401,
+      "seats": 0
+    },
+    {
+      "id": "olano",
+      "name": "OĽANO a priatelia, KÚ a ZA ĽUDÍ",
+      "ballot": 5,
+      "coalition": 3,
+      "votes": 264137,
+      "seats": 16
+    },
+    {
+      "id": "list-6",
+      "name": "Komunistická strana Slovenska",
+      "ballot": 6,
+      "coalition": 1,
+      "votes": 9867,
+      "seats": 0
+    },
+    {
+      "id": "list-7",
+      "name": "Maďarské fórum, Občianski demokrati Slovenska, Za regióny, Rómska koalícia, Demokratická strana",
+      "ballot": 7,
+      "coalition": 5,
+      "votes": 3486,
+      "seats": 0
+    },
+    {
+      "id": "list-8",
+      "name": "Vlastenecký blok",
+      "ballot": 8,
+      "coalition": 1,
+      "votes": 1262,
+      "seats": 0
+    },
+    {
+      "id": "list-9",
+      "name": "Modrí, Most - Híd",
+      "ballot": 9,
+      "coalition": 1,
+      "votes": 7935,
+      "seats": 0
+    },
+    {
+      "id": "list-10",
+      "name": "SPRAVODLIVOSŤ",
+      "ballot": 10,
+      "coalition": 1,
+      "votes": 1335,
+      "seats": 0
+    },
+    {
+      "id": "list-11",
+      "name": "Slovenské Hnutie Obrody",
+      "ballot": 11,
+      "coalition": 1,
+      "votes": 1332,
+      "seats": 0
+    },
+    {
+      "id": "sas",
+      "name": "SaS",
+      "ballot": 12,
+      "coalition": 1,
+      "votes": 187645,
+      "seats": 11
+    },
+    {
+      "id": "list-13",
+      "name": "SME RODINA",
+      "ballot": 13,
+      "coalition": 1,
+      "votes": 65673,
+      "seats": 0
+    },
+    {
+      "id": "list-14",
+      "name": "MySlovensko",
+      "ballot": 14,
+      "coalition": 1,
+      "votes": 2786,
+      "seats": 0
+    },
+    {
+      "id": "sns",
+      "name": "SNS",
+      "ballot": 15,
+      "coalition": 1,
+      "votes": 166995,
+      "seats": 10
+    },
+    {
+      "id": "smer",
+      "name": "SMER – SSD",
+      "ballot": 16,
+      "coalition": 1,
+      "votes": 681017,
+      "seats": 42
+    },
+    {
+      "id": "hlas",
+      "name": "HLAS – SD",
+      "ballot": 17,
+      "coalition": 1,
+      "votes": 436415,
+      "seats": 27
+    },
+    {
+      "id": "aliancia",
+      "name": "SZÖVETSÉG – ALIANCIA",
+      "ballot": 18,
+      "coalition": 1,
+      "votes": 130183,
+      "seats": 0
+    },
+    {
+      "id": "list-19",
+      "name": "SRDCE vlastenci a dôchodcovia - SLOVENSKÁ NÁRODNÁ JEDNOTA",
+      "ballot": 19,
+      "coalition": 1,
+      "votes": 2315,
+      "seats": 0
+    },
+    {
+      "id": "list-20",
+      "name": "SDKÚ - DS - Slovenská demokratická a kresťanská únia - Demokratická strana",
+      "ballot": 20,
+      "coalition": 1,
+      "votes": 771,
+      "seats": 0
+    },
+    {
+      "id": "list-21",
+      "name": "Kotlebovci - Ľudová strana Naše Slovensko",
+      "ballot": 21,
+      "coalition": 1,
+      "votes": 25003,
+      "seats": 0
+    },
+    {
+      "id": "dem",
+      "name": "Demokrati",
+      "ballot": 22,
+      "coalition": 1,
+      "votes": 87006,
+      "seats": 0
+    },
+    {
+      "id": "kdh",
+      "name": "KDH",
+      "ballot": 23,
+      "coalition": 1,
+      "votes": 202515,
+      "seats": 12
+    },
+    {
+      "id": "list-24",
+      "name": "KARMA",
+      "ballot": 24,
+      "coalition": 1,
+      "votes": 2407,
+      "seats": 0
+    },
+    {
+      "id": "republika",
+      "name": "Republika",
+      "ballot": 25,
+      "coalition": 1,
+      "votes": 141099,
+      "seats": 0
+    }
+  ],
+  "voteSource": "https://volby.statistics.sk/nrsr/nrsr2023/sk/vysledky_hlasovania_strany.html",
+  "seatSource": "https://volby.statistics.sk/nrsr/nrsr2023/sk/mandaty_strany.html",
+  "lawSource": "https://static.slov-lex.sk/static/SK/ZZ/2014/180/20230604.print.html#paragraf-66"
+}

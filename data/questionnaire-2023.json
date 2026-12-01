@@ -1,0 +1,421 @@
+{
+  "version": "nr-sr-2023-v1",
+  "manifestos": [
+    {
+      "list": "smer",
+      "url": "https://www.strana-smer.sk/aktuality/blogy/post/volby-2023"
+    },
+    {
+      "list": "ps",
+      "url": "https://progresivne.sk/program/"
+    },
+    {
+      "list": "hlas",
+      "url": "https://strana-hlas.sk/wp-content/uploads/2023/09/Rezortny-program-HLAS.pdf"
+    },
+    {
+      "list": "olano",
+      "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf"
+    },
+    {
+      "list": "kdh",
+      "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf"
+    },
+    {
+      "list": "sas",
+      "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view"
+    },
+    {
+      "list": "sns",
+      "url": "https://www.sns.sk/documents/volebny-program-2023.pdf"
+    },
+    {
+      "list": "republika",
+      "url": "https://cyklokoalicia.sk/wp-content/uploads/2023/09/Volby2023_Programy.odt_0-1.pdf#page=33"
+    },
+    {
+      "list": "aliancia",
+      "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie"
+    },
+    {
+      "list": "dem",
+      "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf"
+    }
+  ],
+  "questions": [
+    {
+      "id": "housing",
+      "topic": "Bývanie",
+      "title": "Ktoré opatrenie na dostupnejšie bývanie by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Posilniť financovanie výstavby nájomných bytov cez samosprávy, družstvá a sociálne podniky bývania. Časť výdavkov pokryť z eurofondov.",
+          "sources": [
+            {
+              "list": "hlas",
+              "url": "https://strana-hlas.sk/wp-content/uploads/2023/09/Rezortny-program-HLAS.pdf#page=6",
+              "location": "PDF, strana 6",
+              "excerpt": "masívnejšie financovať výstavbu nájomných bytov"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Pri hypotéke na prvé vlastné bývanie s úrokom nad 1 % ročne umožniť odpočet úrokov z dane najviac na polovicu splatnosti, maximálne 15 rokov. Zahrnúť aj výmenu za väčšie bývanie.",
+          "sources": [
+            {
+              "list": "kdh",
+              "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=108",
+              "location": "PDF, strana 108",
+              "excerpt": "odpočtom úrokov z výšky dane"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Rozšíriť príspevok na bývanie mimo pomoci v hmotnej núdzi. Nízkopríjmovým domácnostiam kompenzovať náklady nad 30 % príjmu, s nákladovým stropom.",
+          "sources": [
+            {
+              "list": "ps",
+              "url": "https://progresivne.sk/programy/byvanie/#dostupnost-byvania",
+              "location": "Dostupnosť bývania",
+              "excerpt": "náklady na bývanie, ktoré presiahnu 30 % príjmu domácnosti"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "outpatient",
+      "topic": "Zdravotníctvo",
+      "title": "Čo by malo dostať prednosť pri zlepšovaní dostupnosti ambulancií?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Podporiť vznik 200 nových ambulancií všeobecných lekárov a špecialistov v regiónoch, kde chýbajú.",
+          "sources": [
+            {
+              "list": "dem",
+              "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=22",
+              "location": "PDF, strana 22",
+              "excerpt": "Podporíme vznik 200 nových ambulancií"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Zákonom určiť najdlhšie čakacie lehoty pri neakútnych problémoch a v ambulanciách vyhradiť čas na okamžité prijatie akútnych pacientov.",
+          "sources": [
+            {
+              "list": "sas",
+              "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view#page=118",
+              "location": "PDF, strana 118",
+              "excerpt": "Stanovíme zákonné maximálne čakacie lehoty"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Určiť minimálnu sieť ambulancií podľa dát o návštevách a diagnózach. Poisťovne by museli uzavrieť zmluvu so špecializovanou ambulanciou, ktorú kraj zaradí do siete.",
+          "sources": [
+            {
+              "list": "kdh",
+              "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=73",
+              "location": "PDF, strana 73",
+              "excerpt": "Zadefinujeme verejnú minimálnu sieť ambulancií"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rail",
+      "topic": "Doprava",
+      "title": "Ktorá zmena v železničnej doprave by mala mať prednosť?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Otvoriť dotované železničné linky súťaži dopravcov. Jeden z programov podmieňoval otvorenie tratí vyššou kvalitou a rýchlejšou dopravou vzhľadom na cenu pre cestujúcich.",
+          "sources": [
+            {
+              "list": "sas",
+              "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view#page=53",
+              "location": "PDF, strana 53",
+              "excerpt": "Postupne liberalizujeme osobnú dopravu na železničných trasách"
+            },
+            {
+              "list": "aliancia",
+              "url": "https://madarska-aliancia.sk/spravy/volebny-program-aliancie",
+              "location": "Regióny – Infrastruktúra",
+              "excerpt": "verejnú súťaž na prevádzkovanie služieb"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Zlúčiť štátnu osobnú a nákladnú železničnú dopravu a správu tratí do jedného štátneho holdingu.",
+          "sources": [
+            {
+              "list": "republika",
+              "url": "https://cyklokoalicia.sk/wp-content/uploads/2023/09/Volby2023_Programy.odt_0-1.pdf#page=33",
+              "location": "Doprava, bod 4 · dobový archív",
+              "excerpt": "do jedného štátom vlastneného holdingu"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Zmodernizovať hlavné regionálne trate do roku 2030 a ročne zrekonštruovať 100 km tratí v zlom a havarijnom stave.",
+          "sources": [
+            {
+              "list": "hlas",
+              "url": "https://cyklokoalicia.sk/wp-content/uploads/2023/09/Volby2023_Programy.odt_0-1.pdf#page=22",
+              "location": "Moderná železnica a vysokorýchlostné trate · dobový archív",
+              "excerpt": "100 km železničných tratí v zlom a havarijnom stave"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "teachers",
+      "topic": "Školstvo",
+      "title": "Podľa čoho by sa mali zvyšovať platy učiteľov?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Pravidelne zvyšovať platy o infláciu a ďalší rast viazať na merateľné zlepšenie výsledkov žiakov.",
+          "sources": [
+            {
+              "list": "sas",
+              "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view#page=168",
+              "location": "PDF, strana 168",
+              "excerpt": "merateľné zlepšenie vo výsledkoch žiakov"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Viazať rast platov učiteľov na rast priemernej mzdy v slovenskom hospodárstve.",
+          "sources": [
+            {
+              "list": "olano",
+              "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf#page=46",
+              "location": "PDF, strana 46",
+              "excerpt": "naviažeme rast platov učiteľov"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Pravidelne zvyšovať platy tak, aby ich pomer k platom vysokoškolsky vzdelaných ľudí dosahoval hodnoty bližšie ku krajinám OECD.",
+          "sources": [
+            {
+              "list": "dem",
+              "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=39",
+              "location": "PDF, strana 39",
+              "excerpt": "priblížil pomeru v krajinách OECD"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pension",
+      "topic": "Dôchodky",
+      "title": "Ktorý spôsob zvýšenia príjmov na dôchodku by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Zaviesť 13. dôchodok vo výške priemerného dôchodku. Jeden program výslovne odlišoval výšku podľa kategórie dôchodku.",
+          "sources": [
+            {
+              "list": "smer",
+              "url": "https://www.strana-smer.sk/aktuality/blogy/post/volby-2023",
+              "location": "Ad 3 – Sociálne programy",
+              "excerpt": "vo výške priemerného dôchodku v danej kategórii"
+            },
+            {
+              "list": "hlas",
+              "url": "https://strana-hlas.sk/wp-content/uploads/2023/09/Rezortny-program-HLAS.pdf#page=6",
+              "location": "PDF, strana 6",
+              "excerpt": "13. dôchodok vo výške priemerného dôchodku"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Rozložiť dodatočné dôchodkové dávky do 12 mesačných dôchodkov s ohľadom na verejné financie. Úpravu dôchodkov oprieť o vývoj miezd a inflácie.",
+          "sources": [
+            {
+              "list": "kdh",
+              "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=97",
+              "location": "PDF, strana 97",
+              "excerpt": "rozložíme do pravidelných 12 mesačných dôchodkov"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Zvyšovať dôchodky najmä reformou druhého a tretieho piliera v kombinácii so širšími zmenami v ekonomike.",
+          "sources": [
+            {
+              "list": "ps",
+              "url": "https://progresivne.sk/program/",
+              "location": "Dôchodky",
+              "excerpt": "najmä vďaka reforme 2. a 3. piliera"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "energy",
+      "topic": "Energetika",
+      "title": "Ktoré opatrenie pre bezpečné dodávky energie by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Podporiť návrat štátu do vlastníckej štruktúry energetických podnikov, ak sa ukáže ako efektívny.",
+          "sources": [
+            {
+              "list": "smer",
+              "url": "https://www.strana-smer.sk/aktuality/blogy/post/volby-2023",
+              "location": "Ad 1 – Hospodárstvo",
+              "excerpt": "v prípade efektívnosti podporovať návrat štátu"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Garantovať zraniteľným odberateľom prístup k energii z domácich jadrových elektrární.",
+          "sources": [
+            {
+              "list": "hlas",
+              "url": "https://strana-hlas.sk/wp-content/uploads/2023/09/Rezortny-program-HLAS.pdf#page=25",
+              "location": "PDF, strana 25",
+              "excerpt": "garantovaný prístup k domácej jadrovej energii"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Navrhnúť zrušenie sankcií a obnoviť dodávky ruskej ropy, plynu a jadrového paliva.",
+          "sources": [
+            {
+              "list": "sns",
+              "url": "https://www.sns.sk/documents/volebny-program-2023.pdf",
+              "location": "Priorita 13, PDF, strana 3",
+              "excerpt": "obnovenie dodávok ruskej ropy, plynu a jadrového paliva"
+            }
+          ]
+        },
+        {
+          "id": "4",
+          "text": "Vybudovať nový jadrový zdroj, ktorý začne fungovať najneskôr pri vyčerpaní životnosti reaktorov V2 v Jaslovských Bohuniciach.",
+          "sources": [
+            {
+              "list": "kdh",
+              "url": "https://kdh.sk/wp-content/uploads/2023/07/KDH-program-2023-web.pdf#page=27",
+              "location": "PDF, strana 27",
+              "excerpt": "najneskôr pri vyčerpaní životnosti reaktorov"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tax",
+      "topic": "Dane a podnikanie",
+      "title": "Ktorú zmenu zdaňovania firiem by ste uprednostnili?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Vrátiť rovnú daň na úrovni 19 %. Jeden z programov pripúšťal aj nižšiu sadzbu, ak to ekonomická situácia umožní.",
+          "sources": [
+            {
+              "list": "dem",
+              "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=63",
+              "location": "PDF, strana 63",
+              "excerpt": "rovnej dane 19 %"
+            },
+            {
+              "list": "sas",
+              "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view#page=13",
+              "location": "PDF, strana 13",
+              "excerpt": "najviac na úrovni 19 %"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Rozšíriť možnosti zrýchleného odpisovania hmotného a nehmotného majetku, aby firmy mohli rýchlejšie uplatniť investičné náklady.",
+          "sources": [
+            {
+              "list": "ps",
+              "url": "https://progresivne.sk/programy/podnikave-slovensko/#zrychlime-odpisovanie-investicii",
+              "location": "Zrýchlime odpisovanie investícií",
+              "excerpt": "rozšírenia použitia zrýchleného odpisovania"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Zaviesť osobitné dane pre veľké technologické firmy s neprimerane vysokými ziskami.",
+          "sources": [
+            {
+              "list": "sns",
+              "url": "https://www.sns.sk/documents/volebny-program-2023.pdf",
+              "location": "Priorita 11, PDF, strana 3",
+              "excerpt": "osobitné dane pre technologické giganty"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "justice",
+      "topic": "Spravodlivosť",
+      "title": "Ako by sa mala zmeniť právomoc generálneho prokurátora podľa § 363 Trestného poriadku?",
+      "options": [
+        {
+          "id": "1",
+          "text": "Zrušiť právomoc generálneho prokurátora rušiť právoplatné rozhodnutia podľa § 363 a ochranu zákonnosti rozhodnutí presunúť na súdy.",
+          "sources": [
+            {
+              "list": "dem",
+              "url": "https://www.smedemokrati.sk/wp-content/themes/demokrati_theme/assets/Program_demokratov.pdf#page=18",
+              "location": "PDF, strana 18",
+              "excerpt": "zrušením právomoci zrušiť právoplatné rozhodnutia"
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "text": "Upraviť § 363 tak, aby slúžil na otvorenie prípadov na ďalšie vyšetrovanie a nedal sa použiť na ich zastavenie.",
+          "sources": [
+            {
+              "list": "sas",
+              "url": "https://drive.google.com/file/d/1LtK9nyf9Rl1KKWEbGn3ro3I0zAqbavwk/view#page=224",
+              "location": "PDF, strana 224",
+              "excerpt": "otváraniu trestných káuz"
+            }
+          ]
+        },
+        {
+          "id": "3",
+          "text": "Vrátiť rozsah § 363 k pôvodnému zámeru z roku 2005, ponechať ho iba pri chybách, ktoré mohli ovplyvniť rozhodnutie vo veci, a skrátiť lehotu na jeho použitie.",
+          "sources": [
+            {
+              "list": "olano",
+              "url": "https://www.obycajniludia.sk/app/uploads/2023/09/olano_program_2023.pdf",
+              "location": "Prokuratúra, bod 18 · PDF, strany 21–22",
+              "excerpt": "mimoriadny opravný prostriedok zavedený do právneho poriadku"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
