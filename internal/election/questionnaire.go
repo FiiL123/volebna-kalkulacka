@@ -44,6 +44,8 @@ type PublicOption struct {
 	Text string `json:"text"`
 }
 
+var noneOption = PublicOption{ID: None, Text: "Žiadny z návrhov"}
+
 type Option struct {
 	PublicOption
 	Sources []Source `json:"sources"`
@@ -76,7 +78,7 @@ func PublicQuestions(q Questionnaire) []PublicQuestion {
 		for _, option := range question.Options {
 			public.Options = append(public.Options, option.PublicOption)
 		}
-		public.Options = append(public.Options, PublicOption{ID: None, Text: "Žiadny z návrhov"})
+		public.Options = append(public.Options, noneOption)
 		out = append(out, public)
 	}
 	return out

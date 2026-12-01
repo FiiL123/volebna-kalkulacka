@@ -4,8 +4,9 @@ const questionResultsMinimum = 5
 
 type ChoiceResult struct {
 	PublicOption
-	Count int     `json:"count"`
-	Share float64 `json:"share"`
+	Count   int      `json:"count"`
+	Share   float64  `json:"share"`
+	Authors []string `json:"authors,omitempty"`
 }
 type QuestionResult struct {
 	ID      string         `json:"id"`
@@ -50,14 +51,22 @@ func BuildResults(e Election, q Questionnaire, submissions [][]string) (Results,
 		}
 	}
 	if r.Submissions >= questionResultsMinimum {
-		for i, q := range PublicQuestions(q) {
-			row := QuestionResult{ID: q.ID, Topic: q.Topic, Title: q.Title}
-			for _, o := range q.Options {
-				count := counts[i][o.ID]
+		for i, question := range q.Questions {
+			row := QuestionResult{ID: question.ID, Topic: question.Topic, Title: question.Title}
+			addChoice := func(option PublicOption, authors []string) {
+				count := counts[i][option.ID]
 				row.Choices = append(row.Choices, ChoiceResult{
-					PublicOption: o, Count: count, Share: float64(count) / float64(r.Submissions),
+					PublicOption: option, Count: count, Share: float64(count) / float64(r.Submissions), Authors: authors,
 				})
 			}
+			for _, option := range question.Options {
+				authors := make([]string, 0, len(option.Sources))
+				for _, source := range option.Sources {
+					authors = append(authors, source.List)
+				}
+				addChoice(option.PublicOption, authors)
+			}
+			addChoice(noneOption, nil)
 			r.Questions = append(r.Questions, row)
 		}
 	}

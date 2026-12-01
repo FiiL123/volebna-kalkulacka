@@ -171,6 +171,7 @@ fieldset { margin: 1.6rem 0 1.4rem; padding: 0; border: 0; display: grid; gap: .
 .bars { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
 .bar-label { display: flex; justify-content: space-between; gap: .85rem; line-height: 1.45; }
 .bar-label > :last-child { white-space: nowrap; font-variant-numeric: tabular-nums; align-self: start; }
+.bar-authors { margin-top: .2rem; }
 .bar-track, .seat-track { background: #ece9dc; height: .52rem; border-radius: 1rem; overflow: hidden; margin-top: .45rem; }
 .bar-track > div, .seat-track.simulated > div { background: #d4a600; height: 100%; }
 .accordions { display: grid; gap: .6rem; margin-top: 1rem; }

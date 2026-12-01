@@ -69,7 +69,8 @@ func TestBlindQuestions(t *testing.T) {
 	if data.Version != q.Version || !reflect.DeepEqual(data.Questions, election.PublicQuestions(q)) {
 		t.Fatal("wrong public questions")
 	}
-	if strings.Contains(response.Body.String(), `"sources"`) || strings.Contains(response.Body.String(), `"excerpt"`) {
+	if strings.Contains(response.Body.String(), `"authors"`) || strings.Contains(response.Body.String(), `"sources"`) ||
+		strings.Contains(response.Body.String(), `"excerpt"`) {
 		t.Fatal("public questions revealed the authors")
 	}
 	response = makeRequest(t, handler, "GET", "/api/reveal", nil, 200)
@@ -152,10 +153,19 @@ func TestConsentThresholdsRetryAndWithdrawal(t *testing.T) {
 	submit(final, 204)
 	submit(submissionRequest{Receipt: receipt(10), Version: q.Version, Answers: none, Consent: true}, 409)
 	r := results(10, 5)
-	for _, question := range r.Questions {
+	for i, question := range r.Questions {
+		for j, option := range q.Questions[i].Options {
+			authors := make([]string, 0, len(option.Sources))
+			for _, source := range option.Sources {
+				authors = append(authors, source.List)
+			}
+			if choice := question.Choices[j]; choice.ID != option.ID || !slices.Equal(choice.Authors, authors) {
+				t.Fatalf("incorrect authors for %s/%s", question.ID, option.ID)
+			}
+		}
 		index := slices.IndexFunc(question.Choices, func(o election.ChoiceResult) bool { return o.ID == election.None })
-		if index < 0 || question.Choices[index].Count != 5 || question.Choices[index].Share != .5 {
-			t.Fatal("incorrect none count or share")
+		if index < 0 || question.Choices[index].Count != 5 || question.Choices[index].Share != .5 || len(question.Choices[index].Authors) != 0 {
+			t.Fatal("incorrect none result")
 		}
 	}
 	makeRequest(t, handler, "POST", "/api/withdrawals", map[string]string{"receipt": receipt(10)}, 204)

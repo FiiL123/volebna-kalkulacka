@@ -31,7 +31,7 @@ export function Results() {
         <div><dt>Hlasy pre simuláciu</dt><dd>{data.results.contributing}</dd></div>
       </dl>
       <SeatComparison seats={data.results.seats} seatSource={data.seatSource} />
-      <QuestionResults questions={data.results.questions} minimum={data.results.minimum} total={data.results.submissions} />
+      <QuestionResults questions={data.results.questions} minimum={data.results.minimum} total={data.results.submissions} names={data.names} />
       <Methodology data={data} />
     </>}
     <Contribution onWithdrawal={load} />
@@ -82,7 +82,9 @@ function SeatComparison({ seats, seatSource }: { seats: SeatResult[]; seatSource
   </section>;
 }
 
-function QuestionResults({ questions, total, minimum }: { questions?: QuestionResult[]; total: number; minimum: number }) {
+function QuestionResults({ questions, total, minimum, names }: {
+  questions?: QuestionResult[]; total: number; minimum: number; names: Record<string, string>;
+}) {
   return <section aria-labelledby="questions-title">
     <h2 id="questions-title">Ako hlasovali návštevníci</h2>
     {!questions ? <p className="notice">Odpovede podľa tém sa zobrazia po {minimum} odoslaných dotazníkoch.</p> :
@@ -93,8 +95,15 @@ function QuestionResults({ questions, total, minimum }: { questions?: QuestionRe
             <p className="small">Počet odpovedí v tejto otázke · {total}</p>
             <ul className="bars">
               {question.choices.map(choice => <li key={choice.id}>
-                <div className="bar-label"><span>{choice.text}</span>
-                  <span>{choice.count} · {formatPercent(choice.share)}</span></div>
+                <div className="bar-label">
+                  <div>
+                    <span>{choice.text}</span>
+                    {!!choice.authors?.length && <div className="small bar-authors">
+                      {choice.authors.map(id => names[id]).join(' · ')}
+                    </div>}
+                  </div>
+                  <span>{choice.count} · {formatPercent(choice.share)}</span>
+                </div>
                 <div className="bar-track" aria-hidden="true"><div style={{ width: (100 * choice.share) + '%' }} /></div>
               </li>)}
             </ul>

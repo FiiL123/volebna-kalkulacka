@@ -6,7 +6,7 @@ export type RevealedOption = Option & { sources: Source[] };
 export type AuthoredQuestion = Omit<Question, 'options'> & { options: RevealedOption[] };
 export type Reveal = { version: string; names: Record<string, string>; questions: AuthoredQuestion[] };
 
-export type ChoiceResult = Option & { count: number; share: number };
+export type ChoiceResult = Option & { count: number; share: number; authors?: string[] };
 export type QuestionResult = Omit<Question, 'options'> & { choices: ChoiceResult[] };
 export type SeatResult = { id: string; name: string; official: number; simulated?: number };
 export type Manifesto = { list: string; url?: string; omission?: string };
